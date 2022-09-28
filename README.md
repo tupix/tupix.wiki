@@ -2,4 +2,4 @@ Welcome to the tupix wiki!
 
 # Drivers
 
-- [UART](UART)
+- [UART](driver-uart)

@@ -1,6 +1,6 @@
 # Wiki
 
-### [Home](Home)
+### [TOC](README)
 
 ## Drivers
-### [UART](driver-UART)
+### [UART](driver-uart)
