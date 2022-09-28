@@ -3,6 +3,6 @@
 ***
 
 ## Drivers
-### * [Uart](Uart)
+### [Uart](Uart)
 
 ***
